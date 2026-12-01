@@ -128,7 +128,7 @@
       "Note: " + (form.note.value.trim() || "None"),
       "",
       "I confirm I am a Singapore Citizen or PR, aged 25 or above, and eligible to work in Singapore.",
-      "I agree to FindVerge using these details to review my application and contact me."
+      "I agree to Discoveridge using these details to review my application and contact me."
     ];
 
     var payload = {
@@ -137,9 +137,9 @@
     };
 
     try {
-      sessionStorage.setItem("findvergeEnquiryV3", JSON.stringify(payload));
+      sessionStorage.setItem("discoveridgeEnquiryV1", JSON.stringify(payload));
     } catch (err) {
-      summary.textContent = "Your browser didn’t let us save the form. Please email contact@findverge.com and we’ll help you from there.";
+      summary.textContent = "Your browser didn’t let us save the form. Please email contact@discoveridge.com and we’ll help you from there.";
       summary.classList.add("show");
       return;
     }
