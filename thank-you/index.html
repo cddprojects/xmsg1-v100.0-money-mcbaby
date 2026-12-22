@@ -55,7 +55,7 @@
       var ready = document.getElementById("ready");
       var empty = document.getElementById("empty");
       var raw = null;
-      try { raw = sessionStorage.getItem("discoveridgeEnquiryV1"); } catch (err) { raw = null; }
+      try { raw = sessionStorage.getItem("rolehuddleEnquiryV1"); } catch (err) { raw = null; }
       var data = null;
       try { data = raw ? JSON.parse(raw) : null; } catch (err) { data = null; }
 
@@ -85,7 +85,7 @@
       });
 
       document.getElementById("clear-note").addEventListener("click", function () {
-        try { sessionStorage.removeItem("discoveridgeEnquiryV1"); } catch (err) {}
+        try { sessionStorage.removeItem("rolehuddleEnquiryV1"); } catch (err) {}
         ready.hidden = true;
         empty.hidden = false;
       });
